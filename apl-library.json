@@ -1,0 +1,20 @@
+{
+  "name": "pysigma_backend_secops",
+  "package": "pySigma-backend-secops",
+  "version": "1.0.0",
+  "title": "مكتبة pysigma_backend_secops — مكتبة sigma للغة APL للغة APL",
+  "description": "مكتبة sigma للغة APL. كلمات عربية للغة APL تلف حزمة sigma.",
+  "entry": "pysigma_backend_secops_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pySigma-backend-secops"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pysigma_backend_secops"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pysigma_backend_secops"
+}
